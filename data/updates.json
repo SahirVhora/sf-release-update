@@ -1,14 +1,14 @@
 {
   "metadata": {
     "source": "https://help.sap.com/whats-new/8fcf4960eea24f78b1d7613da406a885",
-    "scrapedAt": "2026-11-23T17:27:24.913496",
-    "totalItems": 445,
-    "lastScraped": "2026-11-23 17:27 UTC",
+    "scrapedAt": "2026-11-30T18:25:21.338216",
+    "totalItems": 448,
+    "lastScraped": "2026-11-30 18:25 UTC",
     "availableVersions": [
       "2H 2026"
     ],
     "versionCounts": {
-      "2H 2026": 445
+      "2H 2026": 448
     },
     "releaseDates": {
       "2H 2026": {
@@ -18,6 +18,131 @@
     }
   },
   "items": [
+    {
+      "title": "Prevent Reuse of Cancelled New Hire Records for External Rehires",
+      "description": "When a rehire is initiated, cancelled new hire records that match by email are no longer implicitly reused or reactivated during external user creation. A new external user record is created instead.",
+      "product": "Onboarding",
+      "module": "Onboarding",
+      "feature": "Onboarding",
+      "changeType": "New",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Customer configured",
+      "refNumber": "OBX-27730",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Nov 27, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/efbb77896f9c4f5baa14f62583a1136b.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Available when you're ready. When a rehire is initiated, cancelled new hire records that match by email are no longer implicitly reused or reactivated during external user creation. Test in non-production before enabling broadly.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "New Enhancements from SAP Analytics Cloud for Story Reports - October 2026",
+      "description": "SAP Analytics Cloud has introduced new enhancements for Story reports.",
+      "product": "Platform",
+      "module": "Reporting",
+      "feature": "Story Reports",
+      "changeType": "New",
+      "majorOrMinor": "Major",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "KM-23923",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 20, 2026",
+      "latestRevision": "Nov 27, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/12ca3890a850481daa3e7ded21bcda37.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "high",
+        "label": "High",
+        "color": "#f97316"
+      },
+      "plainEnglish": "Significant new capability - could change how you work. SAP Analytics Cloud has introduced new enhancements for Story reports. Review config steps and test in sandbox first.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Option to Hide the Navigation Header while Embedding Story Reports",
+      "description": "You can now hide the SAP SuccessFactors navigation header when you open Story Reports in SAP Build Work Zone or BTP applications.",
+      "product": "Platform",
+      "module": "Reporting",
+      "feature": "Story Reports",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "AYT-61409",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 27, 2026",
+      "latestRevision": "Nov 27, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/255f0ddb849e405d8fb954d6b1b9cf38.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Updated automatically. You can now hide the SAP SuccessFactors navigation header when you open Story Reports in SAP Build Work Zone or BTP applications.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "HCM Assistants and Agents in Phased Rollout - November 27, 2026",
+      "description": "A batch of Autonomous HCM AI assistants and agents started phased rollout.",
+      "product": "Platform",
+      "module": "SAP Business AI",
+      "feature": "Joule",
+      "changeType": "New",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability in a Phased Approach",
+      "action": "Info only",
+      "enablement": "Contact Customer Engagement Executive or Account Manager",
+      "refNumber": "KM-24188",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 27, 2026",
+      "latestRevision": "Nov 27, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/e9989dc2e5b046ec929e2ad5e8305d24/d8467cc0cd0d4ce886854330bbde154e.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "low",
+        "label": "Low",
+        "color": "#22c55e"
+      },
+      "plainEnglish": "Active automatically - no setup needed. A batch of Autonomous HCM AI assistants and agents started phased rollout.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Enhancements to SmartRecruiters (November 2026)",
+      "description": "Here are the enhancements to SmartRecruiters in November 2026.",
+      "product": "SmartRecruiters",
+      "module": "Applicant Management",
+      "feature": "Not Applicable",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Customer configured",
+      "refNumber": "SMR-936",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 16, 2026",
+      "latestRevision": "Nov 27, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/70500ec957084023aed387fed637ee1c.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Minor update - configure if useful. Here are the enhancements to SmartRecruiters in November 2026.",
+      "releaseVersion": "2H 2026"
+    },
     {
       "title": "Minor Visual Changes in 2H 2026",
       "description": "SAP SuccessFactors made numerous minor visual enhancements in 2H 2026. The following enhancements are of particular note, although many less-visible enhancements have been made.",
@@ -291,6 +416,31 @@
         "color": "#f97316"
       },
       "plainEnglish": "Action required. As an administrator, you can now transport SAP SuccessFactors Learning configurations across instances, reducing the need for manual setup when migrating between environments. Assign an owner and validate the change before production.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Automate Closure of Form I-9 and E-Verify Tasks Upon Employee Termination",
+      "description": "As an administrator, you can now automate the handling of open Section 2 USCIS Form I-9 e-Signature tasks and E-Verify cases when an employee is terminated.",
+      "product": "Onboarding",
+      "module": "Onboarding",
+      "feature": "Offboarding",
+      "changeType": "",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "OBX-44478",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Nov 13, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/2d976e1d2431499ab21b1dc168df6ee4.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "low",
+        "label": "Low",
+        "color": "#22c55e"
+      },
+      "plainEnglish": "Review this change. As an administrator, you can now automate the handling of open Section 2 USCIS Form I-9 e-Signature tasks and E-Verify cases when an employee is terminated.",
       "releaseVersion": "2H 2026"
     },
     {
@@ -669,31 +819,6 @@
       "releaseVersion": "2H 2026"
     },
     {
-      "title": "New Enhancements from SAP Analytics Cloud for Story Reports - October 2026",
-      "description": "SAP Analytics Cloud has introduced new enhancements for Story reports.",
-      "product": "Platform",
-      "module": "Reporting",
-      "feature": "Story Reports",
-      "changeType": "New",
-      "majorOrMinor": "Major",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Automatically on",
-      "refNumber": "KM-23923",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 20, 2026",
-      "latestRevision": "Nov 13, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/12ca3890a850481daa3e7ded21bcda37.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "high",
-        "label": "High",
-        "color": "#f97316"
-      },
-      "plainEnglish": "Significant new capability - could change how you work. SAP Analytics Cloud has introduced new enhancements for Story reports. Review config steps and test in sandbox first.",
-      "releaseVersion": "2H 2026"
-    },
-    {
       "title": "New Table Build Experience is Now Default for Story Reports",
       "description": "Story reports now use the New Table Build Experience for tables by default. When you open an existing Optimized Story that uses the Old Table Build Experience in edit mode, all tables automatically migrate to New Table Build Experience.",
       "product": "Platform",
@@ -866,31 +991,6 @@
         "color": "#f97316"
       },
       "plainEnglish": "Significant update. You can now select SmartRecruiters Access User Group as a group type parameter when you set up the Refresh Synthetic Group Data job in Scheduled Job Manager. Plan configuration changes and communicate to users.",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "Enhancements to to SmartRecruiters (November 2026)",
-      "description": "Here are the enhancements to SmartRecruiters in November 2026.",
-      "product": "SmartRecruiters",
-      "module": "Applicant Management",
-      "feature": "Not Applicable",
-      "changeType": "Changed",
-      "majorOrMinor": "Minor",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Customer configured",
-      "refNumber": "SMR-936",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 16, 2026",
-      "latestRevision": "Nov 13, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/70500ec957084023aed387fed637ee1c.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "medium",
-        "label": "Medium",
-        "color": "#eab308"
-      },
-      "plainEnglish": "Minor update - configure if useful. Here are the enhancements to SmartRecruiters in November 2026.",
       "releaseVersion": "2H 2026"
     },
     {
@@ -1695,7 +1795,7 @@
     },
     {
       "title": "Deletion of the Legacy Performance Preparation Agent - September 30, 2026",
-      "description": "The legacy Performance Preparation Agent reached end of availability on September 30, 2026.",
+      "description": "The legacy Performance Preparation Agent reached end of availability on September 30, 2026. The latest Performance Preparation Agent started phased rollout on November 13, 2026.",
       "product": "Performance & Goals\nPlatform",
       "module": "SAP Business AI",
       "feature": "Joule",
@@ -5441,31 +5541,6 @@
         "color": "#22c55e"
       },
       "plainEnglish": "Active automatically - no setup needed. We've enhanced audit trail consistency, reporting capabilities, and core mapping logic for the Address and Start Date fields.",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "Prevent Reuse of Cancelled New Hire Records for External Rehires",
-      "description": "Cancelled new hire records are no longer matched or reactivated during rehire, and a new external user record is created instead.",
-      "product": "Onboarding",
-      "module": "Onboarding",
-      "feature": "Onboarding",
-      "changeType": "New",
-      "majorOrMinor": "Minor",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Customer configured",
-      "refNumber": "OBX-27730",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 2, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/efbb77896f9c4f5baa14f62583a1136b.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "medium",
-        "label": "Medium",
-        "color": "#eab308"
-      },
-      "plainEnglish": "Available when you're ready. Cancelled new hire records are no longer matched or reactivated during rehire, and a new external user record is created instead. Test in non-production before enabling broadly.",
       "releaseVersion": "2H 2026"
     },
     {
