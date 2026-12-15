@@ -1,14 +1,14 @@
 {
   "metadata": {
     "source": "https://help.sap.com/whats-new/8fcf4960eea24f78b1d7613da406a885",
-    "scrapedAt": "2026-12-07T18:38:33.436110",
-    "totalItems": 448,
-    "lastScraped": "2026-12-07 18:38 UTC",
+    "scrapedAt": "2026-12-15T00:36:47.482970",
+    "totalItems": 453,
+    "lastScraped": "2026-12-15 00:36 UTC",
     "availableVersions": [
       "2H 2026"
     ],
     "versionCounts": {
-      "2H 2026": 448
+      "2H 2026": 453
     },
     "releaseDates": {
       "2H 2026": {
@@ -18,6 +18,331 @@
     }
   },
   "items": [
+    {
+      "title": "Minor Visual Changes in 2H 2026",
+      "description": "SAP SuccessFactors made numerous minor visual enhancements in 2H 2026. The following enhancements are of particular note, although many less-visible enhancements have been made.",
+      "product": "Career and Talent Development\nEmployee Central\nLearning\nOnboarding\nPerformance & Goals\nPlatform\nRecruiting\nTime Tracking",
+      "module": "Candidate Experience",
+      "feature": "Applicable to All",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "KM-23817",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/1217dc9917f1449ca754c3641addb193.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Updated automatically. SAP SuccessFactors made numerous minor visual enhancements in 2H 2026.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Personal Information Import and Export Jobs Supported in Admin Center",
+      "description": "As an administrator, you can now import and export personal information using two new scheduled job types directly from Admin Center.",
+      "product": "Employee Central\nPlatform",
+      "module": "Employee Data",
+      "feature": "Data Import and Export\nPersonal Information\nScheduled Jobs",
+      "changeType": "New",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "ECT-272520",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/f208e543eaca4fc6a9f2785d74f918ea.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "low",
+        "label": "Low",
+        "color": "#22c55e"
+      },
+      "plainEnglish": "Active automatically - no setup needed. As an administrator, you can now import and export personal information using two new scheduled job types directly from Admin Center.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Print and Export People Profile to PDF",
+      "description": "You can now print or export an employee's profile data, including Spotlight and Full Profile, to PDF.",
+      "product": "Employee Central\nPlatform",
+      "module": "User Experience",
+      "feature": "People Profile",
+      "changeType": "New",
+      "majorOrMinor": "Major",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "ECT-268339",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/5f08eb8c1a184032b85c9c25d3880450.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "high",
+        "label": "High",
+        "color": "#f97316"
+      },
+      "plainEnglish": "Significant new capability - could change how you work. You can now print or export an employee's profile data, including Spotlight and Full Profile, to PDF. Review config steps and test in sandbox first.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "xAPI and cmi5 Content Support in Learning",
+      "description": "As an administrator, you can now import, launch, and complete xAPI and cmi5 content packages in Learning, with interaction data captured in a Learning Record Store (LRS).",
+      "product": "Learning",
+      "module": "Content Delivery",
+      "feature": "API",
+      "changeType": "New",
+      "majorOrMinor": "Major",
+      "lifecycle": "Restricted Availability",
+      "action": "Info only",
+      "enablement": "Contact Product Support",
+      "refNumber": "LRN-206176",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/8ac2a9432d4d4045a3485f1de4f258ea.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Significant new capability - could change how you work. As an administrator, you can now import, launch, and complete xAPI and cmi5 content packages in Learning, with interaction data captured in a Learning Record Store (LRS). Review config steps and test in sandbox first.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Redesigned Collections Page in Learning",
+      "description": "We made several enhancements to the layout of the collections page.",
+      "product": "Learning",
+      "module": "Content Discovery",
+      "feature": "Collection",
+      "changeType": "New",
+      "majorOrMinor": "Major",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "LRN-217054",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/012fdc512b9540b6bfcd43ea95ee1546.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "high",
+        "label": "High",
+        "color": "#f97316"
+      },
+      "plainEnglish": "Significant new capability - could change how you work. We made several enhancements to the layout of the collections page. Review config steps and test in sandbox first.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Enhanced Search Filtering by Language and Proficiency",
+      "description": "Learners can now filter library search results by language and proficiency level.",
+      "product": "Learning",
+      "module": "Content Discovery",
+      "feature": "Course Library",
+      "changeType": "New",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Customer configured",
+      "refNumber": "LRN-199704",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/329964539bdb46a4a892338d77be4fc5.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Available when you're ready. Learners can now filter library search results by language and proficiency level. Test in non-production before enabling broadly.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Deprecation of Copy User",
+      "description": "The Copy User functionality in SuccessFactors Learning will reach End of Development on June 2, 2023 and will be deleted on November 15, 2027.",
+      "product": "Learning",
+      "module": "Identity and Access Management",
+      "feature": "Organizational Management",
+      "changeType": "Changed",
+      "majorOrMinor": "",
+      "lifecycle": "Deprecated",
+      "action": "Required",
+      "enablement": "Automatically on",
+      "refNumber": "LRN-140605",
+      "demo": "Not Applicable",
+      "version": "1H 2023\n1H 2024\n1H 2025\n1H 2026\n1H 2027\n2H 2023\n2H 2024\n2H 2025\n2H 2026\n2H 2027",
+      "validAsOf": "Nov 15, 2027",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/e093ec391f4f44eda56052aac8d2f57d.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "critical",
+        "label": "Critical",
+        "color": "#ef4444"
+      },
+      "plainEnglish": "Will stop working - you need a replacement. Timeline: June 2, 2023. Check the linked SAP Note for migration steps.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Enhancements to US VEVRAA Form Handling and Field Metadata Overrides",
+      "description": "You can now use enhanced US VEVRAA form handling and more precise field metadata overrides for compliance forms in Onboarding.",
+      "product": "Onboarding",
+      "module": "Onboarding",
+      "feature": "Compliance Forms",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "Restricted Availability",
+      "action": "Info only",
+      "enablement": "Contact Product Support",
+      "refNumber": "OBX-46273",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Dec 11, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/7de9081d0a5e485fa43534d4f75530eb.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "low",
+        "label": "Low",
+        "color": "#22c55e"
+      },
+      "plainEnglish": "Updated automatically. You can now use enhanced US VEVRAA form handling and more precise field metadata overrides for compliance forms in Onboarding.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Documents on Onboarding Dashboard",
+      "description": "As an administrator or manager, you can now preview new hire documents directly in your browser without downloading them.",
+      "product": "Onboarding",
+      "module": "Onboarding",
+      "feature": "Onboarding Dashboards",
+      "changeType": "New",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "OBX-45628",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Nov 13, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/a14a69836d004c34bc70859a9ea5e041.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "low",
+        "label": "Low",
+        "color": "#22c55e"
+      },
+      "plainEnglish": "Active automatically - no setup needed. As an administrator or manager, you can now preview new hire documents directly in your browser without downloading them.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Respond to Feedback Requests from the Home Tab of the SAP SuccessFactors App in Microsoft Teams",
+      "description": "Users can now give feedback or decline feedback requests from the To-Do section on the Home tab of the SAP SuccessFactors app in Microsoft Teams.",
+      "product": "Performance & Goals",
+      "module": "Continuous Performance Management",
+      "feature": "Continuous Feedback\nWork Tech (Microsoft Teams Integration)",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Customer configured",
+      "refNumber": "WRK-3555",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Dec 11, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/a6b8305a8e29400b959269f693e34a0c.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Minor update - configure if useful. Users can now give feedback or decline feedback requests from the To-Do section on the Home tab of the SAP SuccessFactors app in Microsoft Teams.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "New Sorting and Filtering Option to Export Attributes",
+      "description": "You can now use the filtering and sorting options when exporting attributes from Talent Intelligence Hub.",
+      "product": "Platform",
+      "module": "Integration and Extension",
+      "feature": "Attributes Library\nIntegration Center",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Customer configured",
+      "refNumber": "WSM-29446",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Oct 2, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/1ab9f8b15f3e4dfb86578fc5d9b11abf.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Minor update - configure if useful. You can now use the filtering and sorting options when exporting attributes from Talent Intelligence Hub.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Rule Trace Support for Technical Users in Business Rule Execution",
+      "description": "Administrators can now enable rule tracing for technical users in the Business Rule Execution Log, allowing rule execution performed by technical users to be captured and analyzed.",
+      "product": "Platform",
+      "module": "System Management",
+      "feature": "Business Rules",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Automatically on",
+      "refNumber": "PTCH-52082",
+      "demo": "",
+      "version": "2H 2026",
+      "validAsOf": "Dec 11, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/d976941f677e4b738a84df976fe30df1.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Updated automatically. Administrators can now enable rule tracing for technical users in the Business Rule Execution Log, allowing rule execution performed by technical users to be captured and analyzed.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "Enhancements to SmartRecruiters (December 2026)",
+      "description": "Here are the enhancements to SmartRecruiters in December 2026.",
+      "product": "SmartRecruiters\nSmartRecruiters Winston",
+      "module": "Applicant Management",
+      "feature": "Not Applicable",
+      "changeType": "Changed",
+      "majorOrMinor": "Minor",
+      "lifecycle": "General Availability",
+      "action": "Info only",
+      "enablement": "Customer configured",
+      "refNumber": "SMR-942",
+      "demo": "",
+      "version": "1H 2027\n2H 2026",
+      "validAsOf": "Dec 14, 2026",
+      "latestRevision": "Dec 11, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/2d9c589a0a39420c90ff8335531f94ba.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Minor update - configure if useful. Here are the enhancements to SmartRecruiters in December 2026.",
+      "releaseVersion": "2H 2026"
+    },
     {
       "title": "Prevent Reuse of Cancelled New Hire Records for External Rehires",
       "description": "When a rehire is initiated, cancelled new hire records that match by email are no longer implicitly reused or reactivated during external user creation. A new external user record is created instead.",
@@ -141,31 +466,6 @@
         "color": "#eab308"
       },
       "plainEnglish": "Minor update - configure if useful. Here are the enhancements to SmartRecruiters in November 2026.",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "Minor Visual Changes in 2H 2026",
-      "description": "SAP SuccessFactors made numerous minor visual enhancements in 2H 2026. The following enhancements are of particular note, although many less-visible enhancements have been made.",
-      "product": "Career and Talent Development\nEmployee Central\nLearning\nOnboarding\nPerformance & Goals\nPlatform\nRecruiting\nTime Tracking",
-      "module": "Candidate Experience",
-      "feature": "Applicable to All",
-      "changeType": "Changed",
-      "majorOrMinor": "Minor",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Automatically on",
-      "refNumber": "KM-23817",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Nov 13, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/1217dc9917f1449ca754c3641addb193.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "medium",
-        "label": "Medium",
-        "color": "#eab308"
-      },
-      "plainEnglish": "Updated automatically. SAP SuccessFactors made numerous minor visual enhancements in 2H 2026.",
       "releaseVersion": "2H 2026"
     },
     {
@@ -1491,56 +1791,6 @@
         "color": "#22c55e"
       },
       "plainEnglish": "Active automatically - no setup needed. When replicating the Recurring Payments/Deductions infotype (0014) from Employee Central to Employee Central Payroll, the payment model configuration in Employee Central Payroll is now considered i...",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "xAPI and cmi5 Content Support in Learning",
-      "description": "As an administrator, you can now import, launch, and complete xAPI and cmi5 content packages in Learning, with interaction data captured in a Learning Record Store (LRS).",
-      "product": "Learning",
-      "module": "Content Delivery",
-      "feature": "Learning Content Management",
-      "changeType": "New",
-      "majorOrMinor": "Major",
-      "lifecycle": "Restricted Availability",
-      "action": "Info only",
-      "enablement": "Contact Product Support",
-      "refNumber": "LRN-206176",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 23, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/8ac2a9432d4d4045a3485f1de4f258ea.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "medium",
-        "label": "Medium",
-        "color": "#eab308"
-      },
-      "plainEnglish": "Significant new capability - could change how you work. As an administrator, you can now import, launch, and complete xAPI and cmi5 content packages in Learning, with interaction data captured in a Learning Record Store (LRS). Review config steps and test in sandbox first.",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "Redesigned Collections Page in Learning",
-      "description": "We made several enhancements to the layout of the collections page.",
-      "product": "Learning",
-      "module": "Content Discovery",
-      "feature": "Learning Content Management",
-      "changeType": "New",
-      "majorOrMinor": "Major",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Automatically on",
-      "refNumber": "LRN-217054",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 23, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/012fdc512b9540b6bfcd43ea95ee1546.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "high",
-        "label": "High",
-        "color": "#f97316"
-      },
-      "plainEnglish": "Significant new capability - could change how you work. We made several enhancements to the layout of the collections page. Review config steps and test in sandbox first.",
       "releaseVersion": "2H 2026"
     },
     {
@@ -4819,31 +5069,6 @@
       "releaseVersion": "2H 2026"
     },
     {
-      "title": "Print and Export People Profile to PDF",
-      "description": "You can now print or export an employee's profile data, including Spotlight and Full Profile, to PDF.",
-      "product": "Employee Central\nPlatform",
-      "module": "User Experience",
-      "feature": "People Profile",
-      "changeType": "New",
-      "majorOrMinor": "Major",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Automatically on",
-      "refNumber": "ECT-268339",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 2, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/5f08eb8c1a184032b85c9c25d3880450.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "high",
-        "label": "High",
-        "color": "#f97316"
-      },
-      "plainEnglish": "Significant new capability - could change how you work. You can now print or export an employee's profile data, including Spotlight and Full Profile, to PDF. Review config steps and test in sandbox first.",
-      "releaseVersion": "2H 2026"
-    },
-    {
       "title": "History UI Improvements in the Latest People Profile",
       "description": "We've enhanced the new History UI in the latest People Profile with an improved default view and clearer formatting for new and previous field values.",
       "product": "Employee Central\nPlatform",
@@ -5019,31 +5244,6 @@
       "releaseVersion": "2H 2026"
     },
     {
-      "title": "Enhanced Search Filtering by Language and Proficiency",
-      "description": "Learners can now filter library search results by language and proficiency level.",
-      "product": "Learning",
-      "module": "Content Discovery",
-      "feature": "Course Library",
-      "changeType": "New",
-      "majorOrMinor": "Minor",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Customer configured",
-      "refNumber": "LRN-199704",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 2, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/329964539bdb46a4a892338d77be4fc5.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "medium",
-        "label": "Medium",
-        "color": "#eab308"
-      },
-      "plainEnglish": "Available when you're ready. Learners can now filter library search results by language and proficiency level. Test in non-production before enabling broadly.",
-      "releaseVersion": "2H 2026"
-    },
-    {
       "title": "Category Hierarchy Support in SAP SuccessFactors Learning Search",
       "description": "SAP SuccessFactors Learning search results now reflect category hierarchy associations.",
       "product": "Learning",
@@ -5216,31 +5416,6 @@
         "color": "#eab308"
       },
       "plainEnglish": "Updated automatically. We've enhanced the behavior of learning history imports through the Import Data page to automatically set the class end date as the completion date.",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "Deprecation of Copy User",
-      "description": "The Copy User functionality in SuccessFactors Learning will reach End of Development on June 2, 2023 and will be deleted on November 15, 2027.",
-      "product": "Learning",
-      "module": "Learning",
-      "feature": "Organizational Management",
-      "changeType": "Changed",
-      "majorOrMinor": "",
-      "lifecycle": "Deprecated",
-      "action": "Required",
-      "enablement": "Automatically on",
-      "refNumber": "LRN-140605",
-      "demo": "Not Applicable",
-      "version": "1H 2023\n1H 2024\n1H 2025\n1H 2026\n1H 2027\n2H 2023\n2H 2024\n2H 2025\n2H 2026\n2H 2027",
-      "validAsOf": "Nov 15, 2027",
-      "latestRevision": "Oct 2, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/e093ec391f4f44eda56052aac8d2f57d.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "critical",
-        "label": "Critical",
-        "color": "#ef4444"
-      },
-      "plainEnglish": "Will stop working - you need a replacement. Timeline: June 2, 2023. Check the linked SAP Note for migration steps.",
       "releaseVersion": "2H 2026"
     },
     {
@@ -6694,31 +6869,6 @@
       "releaseVersion": "2H 2026"
     },
     {
-      "title": "Personal Information Import and Export Jobs Supported in Admin Center",
-      "description": "As an administrator, you can now import and export personal information using two new scheduled job types directly from Admin Center.",
-      "product": "Platform",
-      "module": "Employee Data",
-      "feature": "Data Import and Export\nScheduled Jobs",
-      "changeType": "New",
-      "majorOrMinor": "Minor",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Automatically on",
-      "refNumber": "ECT-272520",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 2, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/f208e543eaca4fc6a9f2785d74f918ea.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "low",
-        "label": "Low",
-        "color": "#22c55e"
-      },
-      "plainEnglish": "Active automatically - no setup needed. As an administrator, you can now import and export personal information using two new scheduled job types directly from Admin Center.",
-      "releaseVersion": "2H 2026"
-    },
-    {
       "title": "Check Tool Enhancements",
       "description": "We've enhanced the Check Tool with new periodic execution visibility, expanded quick fix options, an updated history that now includes quick fix results, and a new fix result screen.",
       "product": "Platform",
@@ -7666,31 +7816,6 @@
         "color": "#eab308"
       },
       "plainEnglish": "Available when you're ready. You can now use a new REST API to export the user skills data from the Growth Portfolio. Test in non-production before enabling broadly.",
-      "releaseVersion": "2H 2026"
-    },
-    {
-      "title": "New Sorting and Filtering Option to Export Attributes",
-      "description": "You can now use the filtering and sorting options when exporting attributes from Talent Intelligence Hub.",
-      "product": "Platform",
-      "module": "Integration and Extension",
-      "feature": "Attributes Library\nIntegration Center",
-      "changeType": "Changed",
-      "majorOrMinor": "Minor",
-      "lifecycle": "General Availability",
-      "action": "Info only",
-      "enablement": "Automatically on",
-      "refNumber": "WSM-29446",
-      "demo": "",
-      "version": "2H 2026",
-      "validAsOf": "Nov 13, 2026",
-      "latestRevision": "Oct 2, 2026",
-      "sapLink": "https://help.sap.com/docs/PRODUCTS/8e0d540f96474717bbf18df51e54e522/1ab9f8b15f3e4dfb86578fc5d9b11abf.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
-      "impact": {
-        "level": "medium",
-        "label": "Medium",
-        "color": "#eab308"
-      },
-      "plainEnglish": "Updated automatically. You can now use the filtering and sorting options when exporting attributes from Talent Intelligence Hub.",
       "releaseVersion": "2H 2026"
     },
     {
