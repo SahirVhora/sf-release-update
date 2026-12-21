@@ -1,14 +1,14 @@
 {
   "metadata": {
     "source": "https://help.sap.com/whats-new/8fcf4960eea24f78b1d7613da406a885",
-    "scrapedAt": "2026-12-15T00:36:47.482970",
-    "totalItems": 453,
-    "lastScraped": "2026-12-15 00:36 UTC",
+    "scrapedAt": "2026-12-21T14:18:11.987418",
+    "totalItems": 455,
+    "lastScraped": "2026-12-21 14:18 UTC",
     "availableVersions": [
       "2H 2026"
     ],
     "versionCounts": {
-      "2H 2026": 453
+      "2H 2026": 455
     },
     "releaseDates": {
       "2H 2026": {
@@ -18,6 +18,56 @@
     }
   },
   "items": [
+    {
+      "title": "Talent Scouting Agent in Phased Rollout - December 18, 2026",
+      "description": "We're introducing the Talent Scouting Agent in Phased Rollout.",
+      "product": "Career and Talent Development",
+      "module": "SAP Business AI",
+      "feature": "Joule",
+      "changeType": "New",
+      "majorOrMinor": "Major",
+      "lifecycle": "General Availability in a Phased Approach",
+      "action": "Info only",
+      "enablement": "Contact Customer Engagement Executive or Account Manager",
+      "refNumber": "KM-24274",
+      "demo": "",
+      "version": "1H 2027\n2H 2026",
+      "validAsOf": "Dec 18, 2026",
+      "latestRevision": "Dec 18, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/e9989dc2e5b046ec929e2ad5e8305d24/90a11831923e44dab92383e4927120fa.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Significant new capability - could change how you work. We're introducing the Talent Scouting Agent in Phased Rollout. Review config steps and test in sandbox first.",
+      "releaseVersion": "2H 2026"
+    },
+    {
+      "title": "HCM Assistants and Agents in Phased Rollout - December 15, 2026",
+      "description": "A batch of Autonomous HCM AI assistants and agents started phased rollout.",
+      "product": "Platform",
+      "module": "SAP Business AI",
+      "feature": "Joule",
+      "changeType": "New",
+      "majorOrMinor": "Major",
+      "lifecycle": "General Availability in a Phased Approach",
+      "action": "Info only",
+      "enablement": "Contact Customer Engagement Executive or Account Manager",
+      "refNumber": "KM-24275",
+      "demo": "",
+      "version": "1H 2027\n2H 2026",
+      "validAsOf": "Dec 15, 2026",
+      "latestRevision": "Dec 15, 2026",
+      "sapLink": "https://help.sap.com/docs/PRODUCTS/e9989dc2e5b046ec929e2ad5e8305d24/23f642ea69e842b28054c9bf2deadfd0.html?version=cloud&locale=en-US&parentHref=https%3A%2F%2Fhelp.sap.com%2Fwhats-new%2F8fcf4960eea24f78b1d7613da406a885&parentName=SAP%20SuccessFactors%20Commercial%20What's%20New",
+      "impact": {
+        "level": "medium",
+        "label": "Medium",
+        "color": "#eab308"
+      },
+      "plainEnglish": "Significant new capability - could change how you work. A batch of Autonomous HCM AI assistants and agents started phased rollout. Review config steps and test in sandbox first.",
+      "releaseVersion": "2H 2026"
+    },
     {
       "title": "Minor Visual Changes in 2H 2026",
       "description": "SAP SuccessFactors made numerous minor visual enhancements in 2H 2026. The following enhancements are of particular note, although many less-visible enhancements have been made.",
