@@ -625,6 +625,13 @@ body{
   body{background:#fff !important;color:#000 !important}
 }
 
+@media screen and (max-width: 900px) {
+  .app { flex-direction: column; }
+  .sidebar { max-height: 200px; }
+  .toolbar { flex-direction: column; }
+  .header { height: auto; padding: 12px 16px; gap: 10px; flex-wrap: wrap; position: static; }
+  .header-meta { flex-wrap: wrap; gap: 8px; }
+}
 </style>
 </head>
 <body>
