@@ -60,6 +60,7 @@ trap 'SCRAPER_EXIT=$?; if [[ $SCRAPER_EXIT -ne 0 ]]; then
 fi; exit $SCRAPER_EXIT' EXIT
 
 python3 scraper.py
+python3 scripts/smoke_feed.py
 
 # If we got here, the scraper succeeded (exit 0).  Clear the trap.
 trap - EXIT

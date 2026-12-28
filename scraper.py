@@ -6,6 +6,7 @@ Run: python3 scraper.py
 Output: data/updates.json
 """
 
+import argparse
 import html
 import json
 import re
@@ -818,7 +819,12 @@ def update_index_metadata(output: dict) -> None:
     print(f"Updated static index.html metadata: {title}")
 
 
-def main():
+def main(argv: list[str] | None = None):
+    parser = argparse.ArgumentParser(
+        description="Fetch SAP SuccessFactors What's New release updates into data/updates.json."
+    )
+    parser.parse_args(argv)
+
     print("=" * 60)
     print("SAP SF Release Updates - Scraper")
     print(f"Target: {BASE_URL}")
@@ -843,7 +849,7 @@ def main():
             seen.add(key)
             unique.append(item)
 
-    print(f"\\nTotal extracted: {len(items)}")
+    print(f"\nTotal extracted: {len(items)}")
     print(f"After dedup: {len(unique)}")
 
     validate_items(unique)
